@@ -10,7 +10,7 @@ Este repositorio contiene un ejemplo sencillo de cómo conectar un **ESP32** a *
 
 ## Diagrama de conexión
 
-![Diagrama de conexión ESP32 - Blynk](conexion_esp32_blynk.png)
+Se puedo observar en conexion_esp32_blynk.png
 
 - LED en el pin **GPIO 23** del ESP32.
 - Resistencia en serie recomendada (220–330 Ω).
